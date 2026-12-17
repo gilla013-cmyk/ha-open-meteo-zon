@@ -17,7 +17,10 @@ from .const import CONF_EFFICIENCY, DEFAULT_EFFICIENCY, DOMAIN
 
 
 def _getal(minimum: float, maximum: float, stap: float, eenheid: str | None = None) -> NumberSelector:
-    return NumberSelector(NumberSelectorConfig(min=minimum, max=maximum, step=stap, unit_of_measurement=eenheid, mode=NumberSelectorMode.BOX))
+    config = NumberSelectorConfig(min=minimum, max=maximum, step=stap, mode=NumberSelectorMode.BOX)
+    if eenheid:  # None weigert HA met een kale 400 bij het openen van het scherm
+        config["unit_of_measurement"] = eenheid
+    return NumberSelector(config)
 
 
 def _schema(s: dict[str, Any], met_naam: bool) -> vol.Schema:
