@@ -1,0 +1,15 @@
+{
+  "domain": "open_meteo_zon",
+  "name": "Open-Meteo Zon",
+  "codeowners": [
+    "@gilla013-cmyk"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/gilla013-cmyk/ha-open-meteo-zon",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/gilla013-cmyk/ha-open-meteo-zon/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

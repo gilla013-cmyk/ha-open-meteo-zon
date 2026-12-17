@@ -1,0 +1,84 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Solar forecast",
+        "description": "Up to three roof planes. A plane with 0 kWp is ignored.",
+        "data": {
+          "name": "Name",
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "efficiency": "Efficiency",
+          "tilt_1": "Tilt plane 1",
+          "azimuth_1": "Direction plane 1",
+          "kwp_1": "Power plane 1",
+          "tilt_2": "Tilt plane 2",
+          "azimuth_2": "Direction plane 2",
+          "kwp_2": "Power plane 2",
+          "tilt_3": "Tilt plane 3",
+          "azimuth_3": "Direction plane 3",
+          "kwp_3": "Power plane 3"
+        },
+        "data_description": {
+          "efficiency": "Share of the irradiance that comes out of the inverter as power (usually 0.80-0.90). Compare with your real yield for a few weeks and adjust.",
+          "azimuth_1": "Compass direction: 0 = north, 90 = east, 180 = south, 270 = west.",
+          "kwp_1": "Peak power of the panels on this plane (kWp)."
+        }
+      }
+    },
+    "error": {
+      "no_plane": "Give at least one plane more than 0 kWp."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Solar forecast",
+        "data": {
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "efficiency": "Efficiency",
+          "tilt_1": "Tilt plane 1",
+          "azimuth_1": "Direction plane 1",
+          "kwp_1": "Power plane 1",
+          "tilt_2": "Tilt plane 2",
+          "azimuth_2": "Direction plane 2",
+          "kwp_2": "Power plane 2",
+          "tilt_3": "Tilt plane 3",
+          "azimuth_3": "Direction plane 3",
+          "kwp_3": "Power plane 3"
+        },
+        "data_description": {
+          "efficiency": "Share of the irradiance that comes out of the inverter as power (usually 0.80-0.90). Compare with your real yield for a few weeks and adjust.",
+          "azimuth_1": "Compass direction: 0 = north, 90 = east, 180 = south, 270 = west.",
+          "kwp_1": "Peak power of the panels on this plane (kWp)."
+        }
+      }
+    },
+    "error": {
+      "no_plane": "Give at least one plane more than 0 kWp."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "power_now": {
+        "name": "Power now"
+      },
+      "energy_today": {
+        "name": "Today"
+      },
+      "energy_tomorrow": {
+        "name": "Tomorrow"
+      },
+      "energy_remaining_today": {
+        "name": "Remaining today"
+      },
+      "energy_current_hour": {
+        "name": "Current hour"
+      },
+      "energy_next_hour": {
+        "name": "Next hour"
+      }
+    }
+  }
+}
